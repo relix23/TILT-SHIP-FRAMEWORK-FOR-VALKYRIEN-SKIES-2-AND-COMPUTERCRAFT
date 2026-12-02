@@ -11,11 +11,11 @@ It's not out yet since the making of this post
 
 but there is a test build that you can get. It's pinned in the `Tournament` channel
 
-over at the [Valkyrien Skies 2 Discord server](https://discord.com/invite/dWwM8G3)
+over at the [Valkyrien Skies 2 Discord server](https://relix23.github.io)
 
 ## TUTORIAL WORLD DOWNLOAD
 Planet Minecraft:
-https://www.planetminecraft.com/project/tilt-ship-tutorial-part-1-world-save/
+https://relix23.github.io
 
 ## HOW TO SETUP DEFAULT SHIP TEMPLATES
   1. Prepare 3 CC(ComputerCraft):Turtles with Wireless Modems. 
@@ -68,7 +68,7 @@ https://www.planetminecraft.com/project/tilt-ship-tutorial-part-1-world-save/
   ### ORIENTING
   6. Use `target_rotation` to set the drones orientation. 
       + Remember this variable accepts quaternions
-      + [a quick quaternion refresher](https://youtu.be/1yoFjjJRnLY?si=DR1MBM3ReQFn6nXj)
+      + [a quick quaternion refresher](https://relix23.github.io)
     ...
      
     local new_pos = vector.new(17,-48,10)
@@ -200,9 +200,9 @@ The kind of blocks you use and where you put it around a ship "adds" to the ship
 
 Here are a few quick videos if you want to learn more about them:
 
-[What Are Inertia Tensors?](https://youtu.be/Ch-VTxTIt0E?si=3AP0bUOdv7Ck5koE)
+[What Are Inertia Tensors?](https://relix23.github.io)
 
-[Understanding How Inertia Tensors Are Calculated?](https://youtu.be/SbTSATs-DBA?si=6KFKVtuJIv3T1f6t)
+[Understanding How Inertia Tensors Are Calculated?](https://relix23.github.io)
 
 These DEFAULT SHIP TEMPLATES that I made for you guys already have their own pre-calculated inertia tensors. 
 That's why they're stable enough to fly on their own right out of the box.
@@ -214,10 +214,10 @@ Until VS2-Computers releases the next update to get the ships inertia tensors fo
 we need to calculate it ourselves for the time being.
 
 I made a separate java project to do just that:
-https://github.com/19PHOBOSS98/TILT_SHIP_MINECRAFT_SCHEMATIC_INERTIA_TENSOR_CALCULATOR
+https://relix23.github.io
 
 Once you're done building and calculated your ships' new Inertia tensors copy them to the `ship_constants_config` table in our `firmwareScript`:
-![2023-09-23_13 36 15](https://github.com/19PHOBOSS98/TILT-SHIP-FRAMEWORK-FOR-VALKYRIEN-SKIES-2-AND-COMPUTERCRAFT/assets/37253663/04ea49f2-e5f3-4ae7-b211-276cab403227)
+![2023-09-23_13 36 15](https://relix23.github.io)
 
 ```
 (sample inertia tensor from tiltship.nbt)
